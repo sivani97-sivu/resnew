@@ -1,0 +1,39 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+}
+nav ul{
+    display:flex;
+    flex-direction:row;
+    list-style:none;
+}
+nav ul li {
+    margin: 0 20px;
+}
+a{
+    transition: all 0.3s ease;
+}
+a:hover{
+    background-color: bisque;
+    border-radius: 5px;
+    text-decoration: none;
+    padding: 10px;
+}
+footer{
+    text-align: center;
+}
+#profile{
+    width: 100px;
+
+}
+table{
+    border-color: rgb(1, 10, 7);
+    width: 50%;
+    text-align: center;
+}
+p{
+    text-align: left;
+}
+hr{
+    color: rgb(176, 228, 203);
+}
+    
